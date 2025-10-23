@@ -1,0 +1,100 @@
+/* Form wrapper to center the form */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Form container styling */
+.form-class {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Heading */
+.form-class h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Form row for label + input */
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Label styling */
+.form-row label {
+  font-weight: 600;
+  color: #555;
+  font-size: 16px;
+}
+
+/* Input styling */
+.form-row input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f7f7f7; /* light grey */
+  transition: 0.3s;
+}
+
+.form-row input:focus {
+  border-color: #2575fc;
+  background-color: #e3f0ff;
+  outline: none;
+}
+
+/* Submit button styling */
+.submit-btn {
+  padding: 12px 20px;
+  background-color: #2575fc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #1051c2;
+}
+
+/* Back link styled as button */
+.linkbtn {
+  text-decoration: none;
+  color: #2575fc;
+  text-align: center;
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.linkbtn:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 600px) {
+  .form-class {
+    padding: 30px 20px;
+  }
+}
